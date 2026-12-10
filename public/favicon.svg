@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="NutriNova">
+  <rect width="512" height="512" rx="112" fill="#1D523B"/>
+  <circle cx="256" cy="268" r="148" fill="#2E7D5B"/>
+  <path d="M266 146c74 8 124 66 124 138 0 62-40 108-98 124-22-30-34-64-34-101 0-63 28-112 78-146-64 22-104 74-104 142 0 32 8 62 24 90-54-22-88-70-88-127 0-78 62-128 98-120Z" fill="#F4C95D"/>
+  <path d="M314 198c-38 36-58 80-58 128 0 26 6 51 18 75" fill="none" stroke="#1D523B" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="352" cy="156" r="18" fill="#FFFFFF" opacity=".9"/>
+</svg>
